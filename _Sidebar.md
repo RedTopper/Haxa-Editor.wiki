@@ -8,4 +8,7 @@
   * [Patterns](Share.Pattern)
  * [Export to game](Export)
  * [Importing files to editor](Import)
+ * Help
+  * [I Need Help!](Help.Need)
+  * [I Need Examples!](Help.Examples)
  
