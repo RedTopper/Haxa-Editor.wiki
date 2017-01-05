@@ -7,5 +7,5 @@
   * [Levels](Share.Level)
   * [Patterns](Share.Pattern)
  * [Export to game](Export)
- * [Importing files to game](Import)
+ * [Importing files to editor](Import)
  
