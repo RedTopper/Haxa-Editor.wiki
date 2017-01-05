@@ -11,6 +11,7 @@ Sending an entire level to somebody else (or the whole internet) is a bit more i
 Simply zip them into a folder and transmit them to whoever you want!
 
 Levels are found  in `/hexlevels/<YOUR  LEVEL>.xml`
+
 Patterns are found in `/hexlevels/patterns/<YOUR PATTERN>.xml`
 
 The zip should usually look like this:
