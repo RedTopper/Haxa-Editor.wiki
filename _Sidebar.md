@@ -6,9 +6,9 @@
  * Sharing
   * [Levels](Share.Level)
   * [Patterns](Share.Pattern)
- * [Export to game](Export)
- * [Importing files to editor](Import)
  * More Information
   * [I Need Help!](Help.Need)
   * [I Need Examples!](Help.Examples)
+ * [Export to game](Export)
+ * [Importing files to editor](Import)
  
