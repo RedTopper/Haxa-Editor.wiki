@@ -20,6 +20,7 @@ Creating levels in SuperHaxagon is easy. From scratch, the order of operations l
 | `float`  | Rotation step | The  speed which the level will rotate. This number is usually `TAU` (aka 2.0 * Math.PI) `/ somenumber`, where `somenumber` is the step per frame. <br>Example: if `somenumber` is 30, it will take 30 frames to rotate the hexagon (very fast!) |
 | `float`  | Human step | Similar to Rotation step, this defines how fast the cursor  should move when pressing a button. |
 | `int`    | Pulse speed | How fast, in frames, the level should take  to cycle to the next  color <br> Example: you have two colors  and a pulse speed  of  60. The level will flash between each color every second |
+| `int`    | LevelIndex  | The index of the level that will be executed next after 90 seconds |
 
 Note  about colors: You can have as many colors as  you want in any column, they do not have to contain the same amount. Each group of  colors  will cycle  independently.
 
